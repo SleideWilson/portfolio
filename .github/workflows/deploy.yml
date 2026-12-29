@@ -21,13 +21,13 @@ jobs:
         runs-on: ubuntu-latest
         steps:
             - name: Récupérer le code source (avec le thème)
-              uses: actions/checkout@v4
+              uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
 
               with:
                 submodules: true
 
             - name: Installer Hugo
-              uses: peaceiris/actions-hugo@v3
+              uses: peaceiris/actions-hugo@d1c81a15d4e6dca7086a17b9c2565cb70fd576bf # v3
               with:
                 hugo-version: '0.168.0'
                 extended: true
@@ -37,7 +37,7 @@ jobs:
               run: hugo --minify
 
             - name: Deploy to Cloudflare Pages
-              uses: cloudflare/wrangler-action@v3
+              uses: cloudflare/wrangler-action@9acf94ace14e7dc412b076f2c5c20b8ce93c79cd # v3
               with:
                   apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
                   accountId: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}

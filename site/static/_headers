@@ -1,0 +1,8 @@
+# En-têtes de sécurité appliqués par Cloudflare Pages.
+# Les deux hashes de script-src autorisent les scripts intégrés aux pages :
+#   1. le texte animé de l'accueil (TypeIt)   2. la page 404
+# Si ce texte ou le thème change, Chrome affiche le nouveau hash dans la console.
+/*
+  Strict-Transport-Security: max-age=15552000
+  Permissions-Policy: camera=(), microphone=(), geolocation=()
+  Content-Security-Policy: default-src 'none'; script-src 'self' 'sha256-xwfw/3kohKZdve54O12axbKCAl9pMWH5yW/tfHT4UUY=' 'sha256-boftH3deWFubTj9/Bo1smgt1oqC8Y+Mr38ZG+hKmAak='; style-src 'self' 'unsafe-inline'; img-src 'self' data:; font-src 'self'; connect-src 'self'; manifest-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'; upgrade-insecure-requests

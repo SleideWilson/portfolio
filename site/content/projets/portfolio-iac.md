@@ -157,13 +157,13 @@ Points notables :
 - **Aucun secret dans le code** : le token Terraform est chargé en variable d'environnement au moment de l'exécution (`read -s`), sans jamais être écrit dans un fichier ni dans l'historique du shell. Le token de déploiement est stocké dans les secrets GitHub, chiffré et masqué dans les logs.
 - **Fichiers sensibles exclus du dépôt** : `terraform.tfvars`, le state Terraform et les plans enregistrés sont listés dans `.gitignore`.
 - **Plan relu avant application** : les changements d'infrastructure passent par `terraform plan -out` puis `terraform apply` sur ce plan enregistré, pour appliquer exactement ce qui a été vérifié.
+- **Actions GitHub épinglées par hash de commit** : une étiquette de version déplacée ne peut pas changer le code exécuté par le pipeline.
 
 ## Limites et améliorations prévues
 
 - **State Terraform local** : il est sauvegardé manuellement. Un backend distant le centraliserait, le protégerait et permettrait le verrouillage en cas d'exécutions concurrentes.
 - **Infrastructure appliquée depuis mon poste** : un `terraform plan` automatique en CI sur chaque pull request touchant `infra/` permettrait de relire les changements avant de les appliquer.
 - **Deux URL pour un même site** : `rcloudh.com` et `www.rcloudh.com` servent le même contenu. Une redirection de `www` vers le domaine apex garantirait une URL canonique unique.
-- **Actions tierces référencées par version majeure** : les épingler par hash de commit renforcerait la protection contre une modification malveillante d'une action.
 
 ## Code source
 

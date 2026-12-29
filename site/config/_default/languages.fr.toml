@@ -1,18 +1,18 @@
 disabled = false
-locale = "en"
-label = "English"
+locale = "fr"
+label = "Français"
 weight = 1
 title = "Rodrigue | Cloud & DevOps"
 
 [params]
-  displayName = "EN"
-  isoCode = "en"
+  displayName = "FR"
+  isoCode = "fr"
   rtl = false
   dateFormat = "2 January 2006"
   # logo = "img/logo.png"
   # secondaryLogo = "img/secondary-logo.png"
   description = "Rodrigue HOUNKPATIN - Mon site personnel"
-  copyright = "Copy, _right?_ :thinking_face:"
+  copyright = "© { year } Rodrigue Hounkpatin"
 
 # [params.author]
     name = "Rodrigue Hounkpatin"

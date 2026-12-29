@@ -4,6 +4,8 @@ site/resources/_gen/
 infra/.terraform/
 infra/*.tfstate*
 infra/*.tfvars
+infra/tfplan
+infra/*.tfplan
 
 
 .env

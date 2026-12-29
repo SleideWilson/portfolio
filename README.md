@@ -17,7 +17,7 @@ Déploiement (à chaque push)   git push ──► GitHub Actions ──► hugo
 
 ```text
 .
-├── site/                  # Hugo : contenu, configuration, thème PaperMod (submodule)
+├── site/                  # Hugo : contenu, configuration, thème Blowfish (submodule)
 ├── infra/                 # Terraform : projet Pages, domaines personnalisés, DNS
 └── .github/workflows/     # Pipeline de build et de déploiement
 ```
@@ -80,4 +80,4 @@ Secrets GitHub requis :
 - [ ] Backend distant pour le state Terraform
 - [ ] `terraform plan` automatique sur les pull requests touchant `infra/`
 - [ ] Redirection `www` → domaine apex
-- [ ] Actions GitHub épinglées par hash de commit
+- [x] Actions GitHub épinglées par hash de commit
